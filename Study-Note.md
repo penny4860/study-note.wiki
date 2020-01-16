@@ -1,4 +1,3 @@
-# Study Note
 
 ## 질문
 
