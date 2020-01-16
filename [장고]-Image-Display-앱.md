@@ -1,4 +1,4 @@
-# Image Display 앱 : 모델에 있는 image 를 template 에서 렌더링하는 예제 앱
+* 모델에 있는 image 를 template 에서 렌더링하는 예제 앱
 
 ### 1. skeleton 만들기
 
