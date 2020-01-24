@@ -8,10 +8,14 @@
 ## 질문
 
 * FLOPS 는 정확히 어떤 연산을 count하는 걸까?
+* MBConv?
+* Squeeze-and-Excitation?
 * 읽어볼 논문
 	* mnasnet
 	* Do better imagenet models transfer better?
 	* Proxylessnet
+
+
 
 
 
@@ -56,5 +60,22 @@
 
 ## 3. Compound Scaling
 
+## 4. EfficientNet Architecture
+
+* 개발과정
+	1) NAS로 Baseline Model인 ```EfficientNetB0```을 찾음.
+		* accuracy / flops을 최적화
+		* latency는 반영하지 않았음.
+	2) Compound Scaling 으로 B1 ~ B7까지 scaling
+		* B0의 최적 (alpha, beta, gamma) 조합을 grid search로 찾아 이를 fix
+		* theta를 높여서 B1 ~ B7에 반영
+
+* 모델 구조
+	* mnasnet과 비슷한 구조
+	* 주요 빌딩 블록
+		* MBConv : Mobile Inverted Bottleneck
+			* mobilenet v2, mnasnet
+		* Squeeze-and-Excitation
+			* SENet
 
 
