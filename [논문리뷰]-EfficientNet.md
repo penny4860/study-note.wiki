@@ -4,6 +4,22 @@
 
 ## 요약
 
+* Compound Scaling 방법을 제안
+	* baseline 모델을 scaling 하는 방법으로, 3가지 dimension을 모두 고려
+		* depth
+		* width
+		* resolution
+	* single dimension scaling 방식에 비해 효율적
+* EfficientNet을 제안
+	* NAS로 baseline model을 찾고
+		* mnasnet과 비슷한 구조 : ```MBConv / SE```
+	* compound scaling 방식으로 모델의 크기를 늘림.
+	* ImageNet 성능
+		* ```Accuracy / FLOPS / parameter / cpu inference time``` 에서 좋은 성능
+		* ```training time / gpu inference time``` 에 대한 실험결과는 없음.
+	* Transfer Learning 성능
+
+![](https://miro.medium.com/max/1106/1*5oQHqmvS_q9Pq_lZ_Rv51A.png)
 
 ## 질문
 
@@ -111,8 +127,6 @@
 			* mobilenet v2, mnasnet
 		* Squeeze-and-Excitation
 			* SENet
-
-![](https://miro.medium.com/max/1106/1*5oQHqmvS_q9Pq_lZ_Rv51A.png)
 
 ## 5. Experiments
 
