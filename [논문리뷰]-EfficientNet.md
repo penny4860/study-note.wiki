@@ -60,10 +60,32 @@
 
 ## 3. Compound Scaling
 
+### 3.1. Problem Formulation
+
 * CNN 디자인
 	* layer 구조를 찾는다.
 	* baseline 모델을 찾는다.
 	* baseline 모델을 scaling
+
+
+### 3.2. Scaling Dimensions
+
+* 1st Observation
+	* 3가지(depth, width, resolution) 중에서 1개라도 늘리면 성능이 좋아짐
+	* 너무 늘릴경우 성능향상이 saturation / diminish 된다.
+
+### 3.3. Compound Scaling
+
+* 2nd Observation
+	* 네트워크를 scaling 할떄는 3가지 dimenstion을 골고루 늘려야함.
+
+* compound scaling method
+	* theta : compound scaling coefficient
+		* 모델의 크기를 결정
+	* alpha, beta, gamma : 
+		* 결정된 resource를 어떻게 배분할지를 결정
+
+![](https://www.learnopencv.com/wp-content/uploads/2019/06/compound-scaling-efficient-net.png)
 
 
 ## 4. EfficientNet Architecture
