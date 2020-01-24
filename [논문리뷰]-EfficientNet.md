@@ -7,17 +7,23 @@
 
 ## 질문
 
+* Rmsprop parameter 확인
+	* decay 0.9 and momentum 0.9;
+	* batch norm momentum 0.99;
+	* weight decay 1e-5; 
+	* initial learning rate 0.256 that decays by 0.97 every 2.4 epochs.
 * FLOPS 는 정확히 어떤 연산을 count하는 걸까?
 * MBConv?
 * Squeeze-and-Excitation?
+* stochastic depth?
 * 읽어볼 논문
 	* mnasnet
+	* swish activation : Searching for activation functions. 
+		* relu에 비해 얼마나 느리고 효율적인지 확인
+	* fixed autoaugment policy : Autoaugment: Learning augmentation policies from data.
 	* Do better imagenet models transfer better?
+		* Transfer Learning의 학습 setting 확인할 것.
 	* Proxylessnet
-
-
-
-
 
 # 2. 내용
 
@@ -107,3 +113,31 @@
 			* SENet
 
 ![](https://miro.medium.com/max/1106/1*5oQHqmvS_q9Pq_lZ_Rv51A.png)
+
+## 5. Experiments
+
+### 5.1. Scaling Up MobileNets and ResNet
+
+* 같은 자원을 사용할때 compound scaling이 single dimension scaling 보다 성능이 좋았음.
+
+### 5.2. Imagenet
+
+* Training Setting
+	* rmsprop optimizer
+		* decay 0.9 and momentum 0.9;
+		* batch norm momentum 0.99;
+		* weight decay 1e-5; 
+		* initial learning rate 0.256 that decays by 0.97 every 2.4 epochs.
+	* swish activation
+	* fixed autoaugment policy
+	* stochastic depth
+	* 모델 크기에 따라 dropout ratio 조절
+		* B0 : 0.2
+		* B7 : 0.5
+
+* accuracy / flops / parameters / cpu infrence time 에서 성능이 좋았음
+
+### 5.3. Transfer Learning
+
+
+
