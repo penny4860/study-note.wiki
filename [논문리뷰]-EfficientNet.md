@@ -60,6 +60,12 @@
 
 ## 3. Compound Scaling
 
+* CNN 디자인
+	* layer 구조를 찾는다.
+	* baseline 모델을 찾는다.
+	* baseline 모델을 scaling
+
+
 ## 4. EfficientNet Architecture
 
 * 개발과정
