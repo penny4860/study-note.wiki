@@ -14,4 +14,22 @@
     * [Google Colab](https://github.com/penny4860/study-note/wiki/%EA%B5%AC%EA%B8%80-colab)
 * 장고
     * [장고 구현 과정](https://github.com/penny4860/study-note/wiki/%5B%EC%9E%A5%EA%B3%A0%5D-%EC%9E%A5%EA%B3%A0-%EA%B5%AC%ED%98%84-%EA%B3%BC%EC%A0%95)
+        * [Form](https://github.com/penny4860/study-note/wiki/%5B%EC%9E%A5%EA%B3%A0%5D-Form)
+        * [Template](https://github.com/penny4860/study-note/wiki/%5B%EC%9E%A5%EA%B3%A0%5D-Template)
+        * [View](https://github.com/penny4860/study-note/wiki/%5B%EC%9E%A5%EA%B3%A0%5D-View)
+        * [Model](https://github.com/penny4860/study-note/wiki/%5B%EC%9E%A5%EA%B3%A0%5D-%EB%AA%A8%EB%8D%B8)
+    * [Image Display 앱](https://github.com/penny4860/study-note/wiki/%5B%EC%9E%A5%EA%B3%A0%5D-Image-Display-%EC%95%B1)
+    * [Image Upload 앱](https://github.com/penny4860/study-note/wiki/%5B%EC%9E%A5%EA%B3%A0%5D-Image-Upload-%EC%95%B1)
+    * [Search 앱](https://github.com/penny4860/study-note/wiki/%5B%EC%9E%A5%EA%B3%A0%5D-Search-%EC%95%B1)
+    * [Index page 구현](https://github.com/penny4860/study-note/wiki/%5B%EC%9E%A5%EA%B3%A0%5D-index-page-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
 * 기타
+    * [Docker](https://github.com/penny4860/study-note/wiki/Docker)
+    * [Frontend](https://github.com/penny4860/study-note/wiki/Frontend)
+    * [HTML5](https://github.com/penny4860/study-note/wiki/HTML5-%ED%83%9C%EA%B7%B8)
+    * [Pycharm](https://github.com/penny4860/study-note/wiki/Pycharm-%EB%8B%A8%EC%B6%95%ED%82%A4)
+    * [Rest API](https://github.com/penny4860/study-note/wiki/Rest-API)
+    * [visual studio code](https://github.com/penny4860/study-note/wiki/visual-studio-code)
+
+
+
+
