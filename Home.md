@@ -1,5 +1,6 @@
 
 * 논문리뷰
+    * [EfficientDet](https://github.com/penny4860/study-note/wiki/%5B%EB%85%BC%EB%AC%B8%EB%A6%AC%EB%B7%B0%5D-EfficientDet-:-Scalable-and-Efficient-Object-Detection)
     * [Boosting Standard Classification Architectures Through a Ranking Regularizer](https://github.com/penny4860/study-note/wiki/%5B%EB%85%BC%EB%AC%B8%EB%A6%AC%EB%B7%B0%5D-Boosting-Standard-Classification-Architectures-Through-a-Ranking-Regularizer)
     * [EfficientNet](https://github.com/penny4860/study-note/wiki/%5B%EB%85%BC%EB%AC%B8%EB%A6%AC%EB%B7%B0%5D-EfficientNet)
     * [In defense of the triplet loss for person re identification](https://github.com/penny4860/study-note/wiki/%5B%EB%85%BC%EB%AC%B8%EB%A6%AC%EB%B7%B0%5D-In-defense-of-the-triplet-loss-for-person-re-identification)
