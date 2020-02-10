@@ -4,18 +4,17 @@
 
 ## 요약
 
+<img src="https://hoya012.github.io/assets/img/efficientdet/6.PNG" width="500">
+
 * retinanet을 기본구조로 다음과 같은 내용을 개선
 * 개선 내용
     * Backbone
         * efficientnet을 사용
     * Feature Fusion 방식 : BiFPN
-        * Bidirectional
-            * top-down, bottom-up 을 사용
-        * weighted
-            * fusion할때 weighted parameter를 학습
-        * repeated
-            * 반복횟수는 compound scaling factor
-        * original node를 다른 node에 input으로 사용
+        * <img src="https://hoya012.github.io/assets/img/efficientdet/2.PNG" width="400">
+            1) Bidirectional : top-down, bottom-up 을 사용
+            2) weighted : fusion할때 weighted parameter를 학습
+            3) repeated : 반복횟수는 compound scaling factor
     * Compound Scaling 사용
         * Backbone 
         * input resolution
