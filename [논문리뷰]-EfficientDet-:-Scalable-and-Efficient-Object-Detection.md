@@ -23,20 +23,8 @@
 
 ## 질문
 
-* 일반적인 SGD + momentum은 nestrov가 아닌걸까?
-* BatchNorm parameter
-    * bn-decay / eps / exponential moving average
-    * exponential moving average가 momentum을 말하는 건가?
-* cosine decay rule?
-* resnet50과 efficientnet-B3의 inference time
-    * gpu inference time : resnet50이 더 빠름.
-    * cpu inference time : B3가 더 빠름.
-    * 왜 차이가 날까?
-
-### Solved
-
 * feature fusion할때 weight는 scalar인가?
-    * scalr임.
+    * scalar임.
 
 # 2. 내용
 
