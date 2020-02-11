@@ -85,11 +85,11 @@
     * subnet
         * clsout : ```[P3_cls, P4_cls, P5_cls, P6_cls, P7_cls]```
             * 각각의 shape : ```(W, H, K*A)```
-            * retinanet 최종출력 1: **concat : ```(R, K)```**
+            * **retinanet 최종출력 1: concat : ```(R, K)```**
                 * R개의 possible region에 대해서 K-class를 예측
         * regout : ```[P3_reg, P4_reg, P5_reg, P6_reg, P7_reg]```
             * 각각의 shape : ```(W, H, 4*A)```
-            * retinanet 최종출력 2: **concat : ```(R, 4)```**
+            * **retinanet 최종출력 2: concat : ```(R, 4)```**
                 * R개의 possible region에 대해서 4개의 scala를 예측
 
 * anchors
