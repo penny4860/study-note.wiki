@@ -1,0 +1,126 @@
+
+
+# 1. 정리
+
+## 요약
+
+## 질문
+
+# 2. 내용
+
+## 1. Introduction
+
+## 2. Related Work
+
+## 3. Focal Loss
+
+* CE-loss
+    * 개념
+        * cross entropy는 inverse log (target) probability
+    * 수식
+        * ```ce(pt) = -log(pt)```
+            * pt = p (y=1 일때)
+            * pt = 1-p (y=-1 일때)
+    * 문제점
+        * easy example의 loss가 작지않다.
+            * pt가 1.0에 가까울수록 easy example (분류가 쉬운 샘플)
+        * easy example의 숫자가 너무 많을 경우 rare class의 loss를 압도한다.
+            * 1-stage OD의 경우 
+                * easy negative sample의 숫자가 매우크고
+                * positive sample은 매우 rare함.
+                * **학습할때 easy negative sample의 loss를 줄이느라 정작 positive sample의 loss는 영향력이 떨어진다.**
+
+### 3.1. Balanced Cross Entropy
+
+* 개념
+    * Class 별로 weight를 다르게 두는 방법
+    * 1-stage OD에서는 positive sample이 작으므로 positive loss에 weight를 준다.
+* 수식
+    * ```ce(pt) = -log(pt) * alpha_t```
+        * ```alpha_t``` = alpha (y=1)
+        * ```alpha_t``` = 1-alpha (y=-1)
+    * alpha로 positive/negative의 중요도를 조절
+* 문제점
+    * class별 중요도를 조절할 수 있지만
+    * **hard/easy sample의 중요도를 조절할수 없다.**
+
+### 3.2. Focal Loss Definition
+
+* 개념
+    * hard example의 loss는 유지하면서
+    * easy example의 loss를 낮춘다.
+* 수식
+    * ```FL(pt) = ce(pt) * (1-pt)**gamma```
+        * ```(1-pt)**gamma``` : modulation term
+            * pt ~ 1.0 : easy example
+                * modulation term ~ 0 : loss scale이 작아진다.
+                * **easy sample 에서는 loss가 작아진다.**
+            * pt ~ 0.0 : hard example
+
+### 3.3. Class Imbalance and Model Initialization
+
+* 일반적인 classfication 문제는 pos:neg를 동등한 확률로 초기화
+* imbalance task에서는 rare class의 확률을 낮게 초기화하는 것이 안정적으로 학습된다.
+    * ```bias = -log((1-pi) / pi)```
+
+### 3.4. Class Imbalance and 2-stage
+
+2-stage detector가 imbalance 문제를 해결하는 방법
+
+1) 2-stage cascade
+    * object location을 1000개로 줄인다.
+    * RPN이 object 같은 영역만 출력하므로 대부분의 easy negative는 filtering
+2) mini-batch sampling
+    * 2번째 stage에서 fg:bg의 비율을 1:3으로 맞춘다.
+
+## 4. Retinanet
+
+* 모델 구조
+    * Backbone
+        * in : image
+        * out : ```[C3, C4, C5]```
+    * FPN
+        * out : ```[P3, P4, P5, P6, P7]```
+            * 각각의 shape : ```(W, H, 256)```
+    * subnet
+        * clsout : ```[P3_cls, P4_cls, P5_cls, P6_cls, P7_cls]```
+            * 각각의 shape : ```(W, H, K*A)```
+            * retinanet 최종출력 1: **concat : ```(R, K)```**
+                * R개의 possible region에 대해서 K-class를 예측
+        * regout : ```[P3_reg, P4_reg, P5_reg, P6_reg, P7_reg]```
+            * 각각의 shape : ```(W, H, 4*A)```
+            * retinanet 최종출력 2: **concat : ```(R, 4)```**
+                * R개의 possible region에 대해서 4개의 scala를 예측
+
+* anchors
+    * 1 grid당 9개의 anchor
+        * 3-aspect ratio
+        * 3-scale
+            * ```{2**0, 2**(1/3), 2**(2/3)}```
+
+* 학습할때의 anchor assignment rule
+    * 모든 anchor는 2개 vector에 assign 되어야함.
+        * **concat : ```(R, K)```**
+        * **concat : ```(R, 4)```**
+    * assignment
+        * IOU >= 0.5 : GT
+            * K length vector에서 해당 class를 set
+            * 4 length vector에서 좌표 offset 설정
+        * IOU < 0.4 : BG
+            * K length vector는 모두 0
+            * 4 length vector는 설정 안함.
+
+* classification subnet
+
+(작업중)
+
+* regression subnet
+
+
+### 4.1. Inference / Training
+
+
+## 5. Experiments
+
+
+
