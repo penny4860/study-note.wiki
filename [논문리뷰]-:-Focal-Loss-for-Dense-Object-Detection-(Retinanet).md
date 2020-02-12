@@ -110,15 +110,65 @@
             * K length vector는 모두 0
             * 4 length vector는 설정 안함.
 
-* classification subnet
 
-(작업중)
+
+
+
+
+* classification subnet
+    * input : ```Pn```
+        * ```[W, H, 256]```
+    * 연산과정
+        * ```(3, 3, 256)-conv``` 를 4번반복
+        * ```(3, 3, K*A)-conv``` 를 수행
+    * output : ```Pn_cls_out```
+        * ```[W, H, K*A]```
+            * K : class 숫자
+            * A : anchor 숫자
+        * Grid*Anchor 마다 K-vector를 출력    
 
 * regression subnet
+    * input : ```Pn```
+        * ```[W, H, 256]```
+    * 연산과정
+        * ```(3, 3, 256)-conv``` 를 4번반복
+        * ```(3, 3, 4*A)-conv``` 를 수행
+    * output : ```Pn_reg_out```
+        * ```[W, H, 4*A]```
+            * 4 : Box coordinate
+            * A : anchor 숫자
+        * Grid*Anchor 마다 Box coordinate를 출력    
 
 
 ### 4.1. Inference / Training
 
+* Inference 과정
+    * input : image
+    * output
+        * cls subnet의 출력
+            * ```(P3, P4, P5, P6, P7)-clsout```
+            * 5개 level의 3d-tensor를 2d-tensor로 reshape하고 concat
+                * ```[G, K]```
+        * reg subnet의 출력 : ```[G, 4]```
+            * ```(P3, P4, P5, P6, P7)-regout```
+            * 5개 level의 3d-tensor를 2d-tensor로 reshape하고 concat
+                * ```[G, 4]```
+    * 후처리
+        * nms
+
+* Initialization
+    * Backbone : Imagenet model
+    * cls subnet의 마지막 layer
+        * ```bias = -log((1-pi) / pi)```
+        * background에 prior를 준다.
+    * 나머지 layer
+        * sigma = 0.01, bias = 0
+
+* Optimization
+    * SGD + momentum (0.9)
+    * lr = [0.01, 0.001, 0.0001]
+    * weight decay = 0.0001
+    * 2 batches per GPU
 
 ## 5. Experiments
 
