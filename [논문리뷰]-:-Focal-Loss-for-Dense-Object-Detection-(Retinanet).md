@@ -10,6 +10,20 @@
 
 ## 1. Introduction
 
+* 1-stage 방식의 경우 training 과정에서의 class imbalance 문제로 detector의 성능이 떨어진다.
+	* dense sampling of possible object locations
+
+* 2-stage 방식은 이 문제를 어떻게 해결하는가
+	* proposal stage 에서 candidate region을 줄인다.
+	* classification stage 에서 sampling heuristic을 적용
+    	* foreground / background의 비율을 조절해서 학습 : OHEM
+
+* 1-stage에서도 sampling heuristic을 적용할 수는 없는가?
+    * 적용할 수 있지만, easily classified backgound example이 많아서 비효율적임
+        * (2-stage 방식의 경우, proposal stage에서 easily classified backgound는 거의 없어짐.)
+
+
+
 ## 2. Related Work
 
 ## 3. Focal Loss
