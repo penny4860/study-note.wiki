@@ -4,6 +4,28 @@
 
 ## 요약
 
+
+* 1-stage 방식의 문제점이 class imbalance 문제라고 진단
+    * 2-stage의 경우 rpn에서 easy negative를 제거함으로써 이 문제를 해결
+* 해결책으로 focal loss를 제안
+    * <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRUr8nkFQBGIBhgxXFlxbb3WyWWzjRhePb1qm6w_Ro1_1TPMiwK" alt="focal loss" width="500"/> 
+    * modulating term : ```(1-pt)**gamma```
+        * 분류 난이도에 따른 weighting
+        * pt가 큰(쉬운)sample의 scale을 낮춘다.
+* retinanet 모델로 당시 sota
+    * 1-stage가 SOTA찍은건 최초
+    * <img src="https://www.mdpi.com/sensors/sensors-19-00281/article_deploy/html/images/sensors-19-00281-g004.png" alt="retinanet" width="500"/> 
+    * 성능향상요인
+        * fpn
+        * focal loss + alpha balancing
+            * gamma=2, alpha=0.25
+        * cls subnet의 마지막 layer의 초기화 방식
+            * ```bias = -log((1-pi) / pi)```
+            * ```pi = 0.01```
+                * background sample이 많으므로 backgound에 prior를 줌.
+
+
+
 ## 질문
 
 # 2. 내용
