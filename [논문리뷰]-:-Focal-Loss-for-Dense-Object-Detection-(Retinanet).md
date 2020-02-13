@@ -146,11 +146,6 @@
             * K length vector는 모두 0
             * 4 length vector는 설정 안함.
 
-
-
-
-
-
 * classification subnet
     * input : ```Pn```
         * ```[W, H, 256]```
@@ -207,6 +202,36 @@
     * 2 batches per GPU
 
 ## 5. Experiments
+
+* 학습데이터 : Coco dataset으로 학습
+    * 학습 : train(80K) + val(35k)
+    * Validation : val(5k)
+
+### 5.1. Training Dense Detection
+
+* Loss와 Init에 대한 실험
+    * Cross Enttory + Normal Init : 학습이 잘 안됐음.
+    * Cross Enttory + Prior Init : ```30.2 AP```
+    * Cross Enttory + Prior Init + Alpha Balanced: ```30.2 AP + 0.9```
+    * Cross Enttory + Prior Init + Alpha Balanced + Focal Loss: ```30.2 AP + 0.9 + 2.9```
+* Analysis of the Focal Loss
+    * 실험방법 
+        * Training된 retinanet으로 다수의 sample의 focal loss를 계산
+        * positive / negative 에 대한 loss value를 정렬하여 CDF를 그린다.
+    * 결과
+        * <img src="https://postfiles.pstatic.net/MjAxNzA5MDFfMjMy/MDAxNTA0MjQwMTc2NTIy.abXb3WMtgewizPMsElNUGqvHKTHYkHUzzGrXU6NTul8g.06dLI_XneRmbUtpf7LaGxmdJ1QBM0VLnjmbQ9Tsj2U8g.PNG.sogangori/f4.PNG?type=w1" alt="focal loss" width="500"/> 
+        * loss가 큰 hard sample에 대부분의 loss 가 몰려있음.
+            * gamma가 커질수록
+            * foreground 보다는 backgound에서 
+    * 해석
+        * background sample은 easy negative가 많다 더욱 hard sample에 loss가 몰린다.
+* Focal Loss vs. OHEM
+    * OHEM
+        * loss가 큰 negative sample로 mini-batch를 구성하는 방법
+        * 2-stage 방식에서 2nd stage에서 주로 사용
+    * Focal Loss 와의 비교
+        * 공통점 : high loss sample에 집중한다는 것.
+        * 차이점: OHEM은 easy negative sample을 아예 무시
 
 
 
