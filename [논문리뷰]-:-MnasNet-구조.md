@@ -32,3 +32,25 @@
 * mobile inverted bottleneck에서 relu를 생략하는 이유?
 * sepconv 에서 relu를 생략하는 이유
 * SENet 리뷰
+
+# 내용
+
+## 2. Related Work
+
+* 모바일용 cnn 구조
+    * squeezenet
+        * using lower cost (1x1)-convolutions
+        * reducing filter size
+    * mobilenet v2
+        * inverted residual
+        * linear bottleneck
+    * shufflenet
+        * group convolution
+        * channel shuffle
+    * densenet
+        * learns to connect group convolutions across layer
+
+
+
+
+
