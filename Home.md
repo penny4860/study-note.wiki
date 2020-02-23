@@ -34,6 +34,9 @@
     * [Pycharm](https://github.com/penny4860/study-note/wiki/Pycharm-%EB%8B%A8%EC%B6%95%ED%82%A4)
     * [Rest API](https://github.com/penny4860/study-note/wiki/Rest-API)
     * [visual studio code](https://github.com/penny4860/study-note/wiki/visual-studio-code)
+    * [추천알고리즘 평가지표](https://github.com/penny4860/study-note/wiki/%EC%B6%94%EC%B2%9C%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-%ED%8F%89%EA%B0%80%EC%A7%80%ED%91%9C)
+    * [칼만필터 : single mode](https://github.com/penny4860/study-note/wiki/%EC%B9%BC%EB%A7%8C%ED%95%84%ED%84%B0-:-single-mode)
+    * [칼만필터 : multiple mode](https://github.com/penny4860/study-note/wiki/%EC%B9%BC%EB%A7%8C%ED%95%84%ED%84%B0-:-multiple-mode)
 
 
 
