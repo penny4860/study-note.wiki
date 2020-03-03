@@ -1,5 +1,6 @@
 
 * 논문리뷰
+    * [MobileNetV2](https://github.com/penny4860/study-note/wiki/%5B%EB%85%BC%EB%AC%B8%EB%A6%AC%EB%B7%B0%5D-MobilenetV2:-Inverted-Residuals-and-Linear-Bottlenecks)
     * [mNasNet](https://github.com/penny4860/study-note/wiki/%5B%EB%85%BC%EB%AC%B8%EB%A6%AC%EB%B7%B0%5D-:-MnasNet-%EA%B5%AC%EC%A1%B0)
     * [Yolo-v3](https://github.com/penny4860/study-note/wiki/%5B%EB%85%BC%EB%AC%B8%EB%A6%AC%EB%B7%B0%5D-YOLOv3-:-An-Incremental-Improvement)
     * [Retinanet](https://github.com/penny4860/study-note/wiki/%5B%EB%85%BC%EB%AC%B8%EB%A6%AC%EB%B7%B0%5D-:-Focal-Loss-for-Dense-Object-Detection-(Retinanet))
