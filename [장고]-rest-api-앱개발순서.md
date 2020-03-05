@@ -3,10 +3,10 @@
 	* skeleton code 구현
 		* 앱 생성 / 등록
 	* urls 구현
-		* project/urls.py
-		* app/urls.py
+		* ```project/urls.py```
+		* ```app/urls.py```
 	* View 포맷구현
-		* return Response(None) 으로 뷰의 템플릿만 구현
+		* ```return Response(None)``` 으로 뷰의 템플릿만 구현
 	* request demo 코드 구현
 		* 로컬서버에서 해당 url에 접속되는지 확인
 2) 기능 구현
