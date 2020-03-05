@@ -14,6 +14,7 @@
     * [Optimization 방법 정리](https://github.com/penny4860/study-note/wiki/%5B%EB%94%A5%EB%9F%AC%EB%8B%9D%5D-Optimization-%EB%B0%A9%EB%B2%95-%EC%A0%95%EB%A6%AC)
     * [Tensorflow 2.0](https://github.com/penny4860/study-note/wiki/Tensorflow-2.0)
     * [Tensorflow Serving](https://github.com/penny4860/study-note/wiki/Tensorflow-serving)
+    * [Tensorflow Serving Deploy](https://github.com/penny4860/study-note/wiki/Tensorflow-Serving-Deploy-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4)
     * [Tensorflow JS 개발환경](https://github.com/penny4860/study-note/wiki/Tensorflow-JS-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD)
     * [Text Classification](https://github.com/penny4860/study-note/wiki/Text-Classification)
     * [Image Dataset](https://github.com/penny4860/study-note/wiki/%EC%9D%B4%EB%AF%B8%EC%A7%80-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%85%8B)
