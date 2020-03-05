@@ -19,6 +19,7 @@
     * [Image Dataset](https://github.com/penny4860/study-note/wiki/%EC%9D%B4%EB%AF%B8%EC%A7%80-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%85%8B)
     * [Google Colab](https://github.com/penny4860/study-note/wiki/%EA%B5%AC%EA%B8%80-colab)
 * 장고
+    * [rest api 구현과정](https://github.com/penny4860/study-note/wiki/%5B%EC%9E%A5%EA%B3%A0%5D-rest-api-%EC%95%B1%EA%B0%9C%EB%B0%9C%EC%88%9C%EC%84%9C)
     * [장고 구현 과정](https://github.com/penny4860/study-note/wiki/%5B%EC%9E%A5%EA%B3%A0%5D-%EC%9E%A5%EA%B3%A0-%EA%B5%AC%ED%98%84-%EA%B3%BC%EC%A0%95)
         * [Form](https://github.com/penny4860/study-note/wiki/%5B%EC%9E%A5%EA%B3%A0%5D-Form)
         * [Template](https://github.com/penny4860/study-note/wiki/%5B%EC%9E%A5%EA%B3%A0%5D-Template)
