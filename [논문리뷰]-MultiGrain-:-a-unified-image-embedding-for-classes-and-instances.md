@@ -13,6 +13,27 @@
     * 45 논문확인
     * 코드확인
     * negative j를 선택할 때 pdf 수식이 어떤역할을 하는거지?
+* ```l2-norm ==> pca ==> l2-norm``` 과정에 대해서 연구해보자.
+	* CNN features off-the-shelf: An astounding baseline for recognition
+	* Aggregating deep convolutional features for image retrieval
+	* Particular object retrieval with integral max-pooling of CNN activations
+* 논문리뷰 : Fine-tuning CNN Image Retrieval with No Human Annotation 
+	* alpha-QE
+* 논문리뷰 : Revisiting Oxford and Paris: Large-Scale Image Retrieval Benchmarking
+* Image Embeddings
+	* MultiGrain: a unified image embedding for classes and instances
+	* Sampling Matters in Deep Embedding Learning
+		* contrasive / triplets 를 개선
+	* Unifying Deep Local and Global Features for Image Search
+	* https://jobs.zalando.com/tech/blog/shop-look-deep-learning/?gh_src=4n3gxh1
+	* dataset
+		* street2shop
+		* deep fashion
+		* modanet : ebay
+			* object detection
+			* segmentation
+		* open-images
+
 
 # 2. 내용
 
@@ -99,5 +120,57 @@
         * ```|B|```개의 image
         * original image와 augment된 sample을 positive pair로 사용
 
+## 4. Experiments and Results
 
+### 4.1. Experimental settings
 
+#### Base architecture and training settings
+
+* resnet50
+* learning-rate
+	* ```[0.2, 0.02, 0.002, 0.0002]```
+* batch
+	* batch size : 512, m : 3
+	* 3번 augmentation 해서 512개의 batch 를 채운다.
+		* 170-instance를 sampling 
+
+#### Data augmentation
+
+* full setting
+	* flips
+	* random
+	* resized crop
+	* lighting noise
+	* color jitter
+		* brightness
+		* contrast
+		* saturation
+
+#### Pooling exponent
+
+* ```p=1 / p=3```의 setting을 실험
+* ```p=3```을 사용했을때 retrieval 성능이 좋았음.
+	* convolution feature map의 contrast 커짐. 
+	* local 정보에 집중하는 효과
+
+#### Input size and cropping
+
+* Training time
+	* ```[224, 224]```로 center crop
+* Testing time
+	* 224-resolution : classification task protocal 사용
+		* 가로, 세로중 small side를 256으로 resize
+		* ```[224,224]```로 center crop
+	* 500-resolution, 800-resolution : retrieval task protocol 사용
+		* 가로, 세로중 large side를 ```500,800```으로 resize
+		* center crop 없이 rect(직사각형) image로 입력
+
+#### Margin loss and batch sampling
+
+* margin loss hyperparameter
+	* "Sampling matters in deep embedding learning." 의 설정을 사용
+
+### 4.3. Analysis of the tradeoff parameter
+
+* lambda : cls task의 loss importance
+* lambda = 0.5가 equal importance 를 의미하지 않는다.
