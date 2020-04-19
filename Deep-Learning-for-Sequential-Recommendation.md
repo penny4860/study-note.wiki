@@ -1,0 +1,253 @@
+
+
+# 1. 정리
+
+## 질문
+
+* behavior object(item)의 다른 정보(image, text description)를 포함하는 방식을 조사해보자. : ```2.1```
+* Next item recommendation with self-attention. (2018) 논문리뷰 : ```2.3.2```
+* multi-behavior방식은 왜 (transaction-based방식처럼) user preference를 고려하지 않지? : ```3.1, 3.2```
+* GRU4Rec ```3.2.1.1```
+    * input 구조
+        * sequence의 모든 입력 item을 각각 임베딩해서 weighted average 해서 1개 vector를 입력하는 건가?
+        * item 각각을 임베딩해서 1개씩 순서대로 rnn에 입력하는 건가
+    * (그림8) 에서 embedding layer의 출력이 각 단계의 GRU에 연결되어있는건 어떤 의미지?
+    * 학습 방식
+        * session-parallel mini-batch 방식으로 batch를 구성할때 padding을 넣어서 길이를 맞추는 건가?
+        * popularity-based negative sampling 이 어떤건지 모르겠음..
+        * GRU4Rec의 학습 방법과 개선 버전의 논문을 리뷰하자.
+    * p-rnn 에서 item의 text/image 정보를 어떻게 추가했을까? (28번 논문)
+* ARNN (71)
+    * rnn기반 model에 user context 정보를 추가하는 방식을 확인
+* (37) : session을 target / supporting sequence로 분할해서 어떻게 쓰는 걸까? ```3.3.1. Rnn-based models```
+* (9) : 추천의 다양성을 추구한 논문 리뷰
+* attention은 seq2seq구조인데 이걸 어떻게 쓴 걸까?
+* 테이블 1에 나온 논문들 리뷰하자.
+
+# 2. 내용
+
+## 1. Intro
+
+* 온라인 platform 에서의 Traditional recommend systems
+    * 분류
+        * content based
+        * colaborative filtering
+    * 문제점
+        * 모든 user의 동작을 같은 중요도로 고려한다. (즉, sequential data로 다루지 않는다.)
+* Sequential recommendation
+    * 용어
+        * session-based, session-aware, sequence-aware recommendataion 이라고도 함.
+    * sequential recommendation에서는 long-term preference(장기적인 선호도)와 shor-term interest(단기적인 관심사)를 동시에 고려해야한다.
+    * sequential data를 모델링하는 방법을 도입하려는 시도가 있었음.
+* Deep Learning 기반의 sequence recommendation
+    * 딥러닝이 NLP에서 성과를 보였고 이를 sequence recommendation에 적용하려는 시도가 있음.
+    * Application
+        * e-commerce / point-of-interest / music / video
+* Contribution
+    1) DL 기반 sequential recommendation 에 대한 overview
+    2) 3가지 추천 시나리오에 따른 classification framework를 제안
+    3) DL 기반 sequential recommendation에 영향을 주는 factor를 정리
+    4) open issue / future direction에 대한 서술
+
+### 1.1. Related Survey
+
+* Use of deep learning in modern recommendation system: A summary of recent works. arXiv preprint arXiv:1712.07525 (2017).
+    * DL based 추천에 대한 요약
+    * 3가지 분류
+        * collaborative filtering
+        * content-based
+        * hybrid
+* A review on deep learning for recommender systems: challenges and remedies (2018)
+    * 추천에 적용된 딥러닝 기술을 중심으로 서술
+* Deep learning based recommender system: A survey and new perspectives. (2019)
+* Sequence-aware recommender systems. (2018)
+* A survey on session-based recommender systems (2019)
+
+## 2. Overview
+
+### 2.1. Concept Definitions
+
+* user의 동작 (behavior)
+    * definition
+        1) behavior object (item)
+            * 딜 id
+            * 딜에 대한 다른 정보를 포함할 수 있다.
+                * text descriptions
+                * image
+                * interaction time
+        2) behavior type
+            * search / click / add-to-cart / buy / share
+    * notation
+        * ```a_i = (c_i, o_i)```
+            * i-번쨰 action
+            * ```c_i``` : action 종류
+            * ```o_i``` : item
+* Sequential Recommend System
+    * input : behavior sequence
+    * output : items
+* behavior sequence의 3가지 분류
+    1) Experience-based behavior sequence : ```same objects / different types```
+        * 같은 item에 대한 다른 동작을 모두 record
+    2) Transaction-based behavior sequence : ```different objects / same types```
+        * 1가지 동작만을 record
+    3) Interaction-based behavior sequence : ```different objects / differrent types```
+        * 같은 item은 1가지 동작(최종 action)만 record
+
+### 2.2. Sequential Recommendation Tasks
+
+* ```(p_1, p_2, ...., p_I) = func(a_1, a_2, ..., a_t, u)```
+    * input
+        * ```a_1, a_2, ..., a_t``` : behavior sequence
+        * ```u``` : user profile
+    * output
+        * ```(p_1, p_2, ...., p_I)```
+        * item별 확률값
+
+### 2.3 Related Models
+
+#### 2.3.1 Traditional Methods.
+
+#### 2.3.2 Deep Learning Techniques. 
+
+* RNNs
+    * DL 기반의 sequential recomendation task의 주류
+    * 장점
+        * item끼리의 dependency를 (within a session, across differenct session)에서 모두 잘 capture 한다.
+    * 단점
+        * longer sequence에서의 dependency를 모델링하기 힘들다.
+* CNNs
+    * local information의 dependent relationship을 잘 capture한다.
+* Attention mechanisms
+    * vanilla attention을 sequential recommendation에 적용
+    * self-attention (transformer)을 sequential recommendation에 적용 
+        * 더 좋은 성능을 보임.
+
+## 3. SEQUENTIAL RECOMMENDATION ALGORITHMS
+
+### 3.1. Experience-based sequential recommendations
+
+* multi-behavior recommendation
+* 목표 : user의 next behavior를 예측하는 것.
+
+#### 3.1.2. DL-based 
+
+* NMTR : ```[20]```
+    * behavior type간의 관계를 capture하기위해 cascade prediction 방식을 사용
+
+### 3.2. Transaction-based sequential recommendations
+
+* 1개의 behavior만 존재 (click, buy)
+* item끼리의 sequential relationship과 user preference를 고려
+
+#### 3.2.1. Rnn-based models
+
+##### 3.2.1.1. GRU4Rec-based models
+
+* GRU4Rec
+    * sequential recommendation task에 rnn을 적용한 첫 번째 논문
+    * user 정보는 사용하지 않았음.
+    * 모델 구조
+        * input layer
+            * item의 임베딩
+            * (또는) item 여러개의 임베딩의 weighted average
+    * 학습 방식
+        * session-parallel mini-batch 방식
+            * 모든 session의 길이를 같게 만들어서 mini-batch를 구성하는 방식
+        * popularity-based negative sampling
+            * 모든 item의 ranking을 구하고 sample을 구성
+* 개선 방식
+    * 학습 방식의 개선
+        * facilitating training (76)
+            * data augmentation을 사용
+        * dwell time (8)
+            * mini-batch 구성 방식을 개선
+        * Additional sampling for negative sampling (26)
+            * popularity-based negative sampling 방법을 개선
+    * item 정보를 추가
+        * text description 이나 image 정보를 추가
+        * p-rnn (28)
+            * click sequence와 click된 item 정보를 사용
+
+##### 3.2.1.2. With user representation
+
+##### 3.2.1.2. Context-aware sequential recommendation
+
+* Context 정보
+    * input context
+        * user behavior 1개에 대한 정보 (age, gender, location, time, weather)
+    * transition context
+        * user behavior 사이에 대한 정보 (time interval)
+* ARNN (71)
+    * rnn에 user side context 정보를 추가
+    * rnn 기반 추천모델에 user context 정보를 추가하는 방식을 제안
+
+#### 3.2.2. CNN-based models
+
+* RNN 모델의 단점
+    * 짧은 sequence에 대한 모델만 가능
+    * expensive computing costs
+* CNN 모델
+    * 왜 쓰지?
+        * rnn의 단점을 극복하기 위한 시도
+        * long term preference를 capture하기 좋은 구조
+    * 관련 연구
+        * 3d-cnn (78)
+            * item id, name, category에 대한 embedding matrix를 설계
+        * caser (77)
+            * 이전 item의 embedding matrix를 image로 간주
+            * horizontal layer / vertical layer를 함께 사용해서 point-level, union-level sequential pattern을 capture
+        * cnn-rec (29)
+            * (77)과 비슷하지만 vertical convolution을 사용하지 않았음
+        * NextItNet (95)
+            * residual block 구조를 사용해서 short/long time dependency 정보를 capture
+
+#### 3.2.3. Attention-based models
+
+##### 3.2.3.1. Vanilla Attention
+
+* encoder-decoder 구조의 attention을 사용해서 sequence 내부의 noise를 제거 (실수로 클릭한 아이템)
+
+##### 3.2.3.2. Self Attention
+
+* SASRec (98, 34)
+* Bert4Rec (19)
+* (9) : 추천의 다양성을 추구
+
+
+### 3.3. Interaction-based Sequential Recommendation
+
+* 서로 다른 행동(click/buy)를 구분하기 때문에 더 복잡한 구조를 보인다.
+
+#### 3.3.1. Rnn-based models
+
+* (78)
+* (37) : session을 target / supporting sequence로 분할
+    * target behavior (구매 행동)
+        * prediction task에 대한 더 efficient information
+    * 나머자 (click 찜등)
+        * target 행동을 예측하기 위한 supporting sequence로 사용
+* (41) : 모델을 2개의 component로 나누어서
+    1) neural item embedding
+    2) discriminative behavior learning
+        * utilizes all types of behavior
+* (45) : multi-behavior sequence를 모델링
+* (69) : context information을 사용해서 rnn 구조를 수정
+
+#### 3.3.2. Other models
+
+* Attention
+    * AtRank (103)
+        * self attention과 vanilla attention을 같이 사용
+        * self attention : among behaviors
+        * vanilla attention : different behaviors
+    * CASN (30)
+        * Atrank를 개선
+
+### 3.4. Concluding remarks
+
+* Rnn과 Attention mechanism이 sequencial recommendation task의 주류를 이루고 있음.
+* interaction-based task는 이슈가 남아있음.
+    1) behavior type과 item이 거의 동등하게 취급
+        * Atrank에서 behavior type/item에 같은 attention score를 적용
+    2) diffenent behavior type을 잘 구분하지 않기도 함.
+    3) behaviorrksdp correlation이 무시되기도 함.
