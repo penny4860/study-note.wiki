@@ -23,6 +23,16 @@
 * (9) : 추천의 다양성을 추구한 논문 리뷰
 * attention은 seq2seq구조인데 이걸 어떻게 쓴 걸까?
 * 테이블 1에 나온 논문들 리뷰하자.
+* ```Table 2. The influential factors on DL-based sequential recommender systems.``` 에 있는 논문들 리뷰
+* (56) : user의 behavior sequence를 입력으로 user representation을 어떻게 학습했는지 리뷰
+* negative sampling 관련
+    * popularity based sampling
+        * popular 한 item에 대해서 interaction 이 없으면 negative sample 이라고 했다.
+        * negative sample을 학습과정에서 어떻게 쓰겠다는 건지 모르겠음.
+    * uniform sampling을 negative sample을 사용하지 않는건가?
+    * additional sampling은 (26) 논문의 내용을 확인해 보자.
+
+
 
 # 2. 내용
 
@@ -251,3 +261,90 @@
         * Atrank에서 behavior type/item에 같은 attention score를 적용
     2) diffenent behavior type을 잘 구분하지 않기도 함.
     3) behaviorrksdp correlation이 무시되기도 함.
+
+
+## 4. Influential Factors on DL-based models
+
+### 4.1. Input Module
+
+* figure 10
+* table 2
+
+#### 4.1.1. Side Information
+
+* item관련 정보를 추가하는 방법 (image/text)
+    * p-RNN (28), (30)
+* 거래관련 정보를 추가 (dwell time)
+
+#### 4.1.2. Behavior Type
+
+* 다른 행동은 다른 의도를 나타내므로, 분리할 필요가 있음.
+    * ```buy```는 long-term preference를 capture하는데 용이
+    * ```click```등의 다른 행동은 short-term interest를 capture데 용이
+* 다른 행동을 다루는 방법들
+    * CBS (37)
+        * ```buy```를 포함한 target sequence와 나머지 supporting sequence로 나누어서 학습
+    * BINN (20)
+        * short-term interest를 capture할때는 모든행동을 사용
+        * long-term preference를 capture할떄는 ```buy```만 사용
+    * (103)
+        * behavior type각각의 임베딩 vector를 학습해서 concat하는 방법을 사용
+
+### 4.2. Data Processing
+
+#### 4.2.1. Embedding Design
+
+* item, user, session을 vector로 변환하는 과정
+* 사용예시
+    * (21) : ecommerce application에서 item embedding과정에서 word2vec을 사용
+    * (41) : w-item2vec
+        * skip gram 모델 기반의 item vector representation 방법
+    * (90) : session embedding
+
+#### 4.2.2. Data Augmentation
+
+* (76) original input session을 training sequence로 활용
+    * GRU4Rec의 성능을 14.7% 올렸음.
+* (73) Dropout
+    * ```xs -> y``` 에서 xs의 일부를 삭제하는 방법
+
+
+### 4.3. Model Structure
+
+#### 4.3.1. Incorporating Attention Mechanisms
+
+* attention을 쓰는게 좋음.
+
+#### 4.3.2. Combining with Conventional Methods
+
+* 기존의 traditional method와 DL을 병합하는 방식
+
+#### 4.3.3. Adding Explicit User Representation
+
+* user의 성향(long-term preference)을 명시적으로 학습
+* 2가지 방법
+    1) user embedded models
+        * embedding 방식으로 user representation을 학습
+        * 단점
+            * cold-start
+            * user의 dynamic preference를 반영할 수 없음.
+        * 결국은 recurrent 방식이 더 좋다.
+    2) user recurrent models
+        * user representation을 recurrent component로 학습
+        * (56) : rnn framework로 user의 long-term preference를 behavior sequence로 학습
+
+
+### 4.4. Model Training
+
+학습 전략 (학습을 어떻게 돌릴것인가)에 대한 서술
+
+#### 4.4.1. Negative sampling
+
+* popularity-based sampling
+    * popular item에 대해서 그 user의 interaction이 없다면, 싫어하는 item이라고 가정
+* uniform sampling
+* additional sampling (26)
+    * negative sampling 공식 : ```supp_i**alpha```
+    * ```alpha == 0``` : uniform sampling
+    * ```alpha == 1``` : popularity sampling
+
