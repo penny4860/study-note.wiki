@@ -1,5 +1,14 @@
+# 질문
+
+* GRU4Rec
+    * original GRU는 ```input vector``` / ```hidden vector```를 입력 받는다. 그림 1에서의 구조대로라면 3개를 입력받는건가?
+    * ```3.1.1 Session-Parallel mini-batches``` 에서 BTPP를 안쓰고 1-step으로만 학습하면 hidden layer끼리의 weight는 업데이트를 못하는거 아닌가? (Fig. 2)
+    * Item-kNN이 어떤건지 모르겠다. 조사해보자.
+
+# 목차
 
 * 논문리뷰
+    * [GRU4Rec](https://github.com/penny4860/study-note/wiki/GRU4Rec-:-Session-based-Recommendations-with-Recurrent-Neural-Networks)
     * [MobileNetV2](https://github.com/penny4860/study-note/wiki/%5B%EB%85%BC%EB%AC%B8%EB%A6%AC%EB%B7%B0%5D-MobilenetV2:-Inverted-Residuals-and-Linear-Bottlenecks)
     * [mNasNet](https://github.com/penny4860/study-note/wiki/%5B%EB%85%BC%EB%AC%B8%EB%A6%AC%EB%B7%B0%5D-:-MnasNet-%EA%B5%AC%EC%A1%B0)
     * [Yolo-v3](https://github.com/penny4860/study-note/wiki/%5B%EB%85%BC%EB%AC%B8%EB%A6%AC%EB%B7%B0%5D-YOLOv3-:-An-Incremental-Improvement)
