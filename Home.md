@@ -8,6 +8,7 @@
 # 목차
 
 * 논문리뷰
+    * [Bert4Rec](https://github.com/penny4860/study-note/wiki/Bert4Rec)
     * [Contextual Self-Attention Network for User Sequential Recommendation](https://github.com/penny4860/study-note/wiki/CSAN:-Contextual-Self-Attention-Network-for-User-Sequential-Recommendation)
     * [Context-aware Sequential Recommendation](https://github.com/penny4860/study-note/wiki/Context-aware-Sequential-Recommendation)
     * [GRU4Rec](https://github.com/penny4860/study-note/wiki/GRU4Rec-:-Session-based-Recommendations-with-Recurrent-Neural-Networks)
@@ -20,6 +21,8 @@
     * [EfficientNet](https://github.com/penny4860/study-note/wiki/%5B%EB%85%BC%EB%AC%B8%EB%A6%AC%EB%B7%B0%5D-EfficientNet)
     * [In defense of the triplet loss for person re identification](https://github.com/penny4860/study-note/wiki/%5B%EB%85%BC%EB%AC%B8%EB%A6%AC%EB%B7%B0%5D-In-defense-of-the-triplet-loss-for-person-re-identification)
 * 딥러닝
+    * [Multi-Head-Attention](https://github.com/penny4860/study-note/wiki/Multi-Head-Attention)
+    * [Scaled-Dot-Product-Attention](https://github.com/penny4860/study-note/wiki/%ED%95%9C%EA%B5%AD%EC%96%B4-%EC%9E%84%EB%B2%A0%EB%94%A9-:-5.5.1-Scaled-Dot-Product-Attention)
     * [Batch Norm](https://github.com/penny4860/study-note/wiki/%5B%EB%94%A5%EB%9F%AC%EB%8B%9D%5D-BatchNorm)
     * [Hyper parameter setting](https://github.com/penny4860/study-note/wiki/%5B%EB%94%A5%EB%9F%AC%EB%8B%9D%5D-Hyper-parameter-setting-:-mNasnet,-Efficientnet)
     * [Optimization 방법 정리](https://github.com/penny4860/study-note/wiki/%5B%EB%94%A5%EB%9F%AC%EB%8B%9D%5D-Optimization-%EB%B0%A9%EB%B2%95-%EC%A0%95%EB%A6%AC)
