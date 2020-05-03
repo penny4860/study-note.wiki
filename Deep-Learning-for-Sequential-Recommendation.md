@@ -31,6 +31,8 @@
         * negative sample을 학습과정에서 어떻게 쓰겠다는 건지 모르겠음.
     * uniform sampling을 negative sample을 사용하지 않는건가?
     * additional sampling은 (26) 논문의 내용을 확인해 보자.
+* 평가 metric
+    * recall / MRR / map / ndcg 에 대해서 정리해보자.
 
 
 # 2. 내용
@@ -354,5 +356,72 @@
 * 변형
 	1) item boosting
 	2) user-parallel mini-batch
+
+#### 4.4.3  Loss Function Design.
+
+(생략)
+
+## 5. EMPIRICAL STUDIES ON INFLUENTIAL FACTORS
+
+* 논문에서 서술한 influential factors에 대한 실험을 진행
+
+### 5.1 Experimental Settings
+
+#### 5.1.1 Datasets
+
+* RecSys15 / RecSys19 / LastFM
+
+#### 5.1.2 Model
+
+* 실험방법
+    * Gru4Rec을 기본 모델로 사용하고, influential factor를 추가해가면서 실험
+* Influential Factors
+    1) input module
+        * item category
+            * category 임베딩을 추가
+        * dwell time
+            * 8번 논문
+        * Behavior type
+            * 행동 type 정보를 임베딩으로 추가
+    2) Data processing module
+        * data augmentation
+    3) model structure
+        * NARM : GRU4rec에 attention을 추가
+        * weighted model
+            * (31)
+            * DL + KNN
+        * Adding user representation
+            * user id에 대한 임베딩 layer를 추가
+    4) Training module
+        * loss
+        * sampling method
+        * size of negative samples
+
+#### 5.1.3 Evaluation Metrics
+
+* recall : target item이 추천 list에 있는지
+* MRR : target item이 추천 list에서 ranking이 높은지를 측정
+* MAP : target list가 추천 list에서 ranking이 높을 수록 score가 높음.
+* NDCG : target list와 추천 list의 ranking이 얼마나 일치하는가
+
+### 5.2 Results
+
+#### 5.2.1 Input Module
+
+* Side Information
+    * item category / dwell time 모두 사용해서 나빠지지는 않았다.
+* Behavior Type
+    * 큰 차이는 없었음.
+    * 사용한 데이터셋의 문제일수도 있음.
+
+#### 5.2.2 Data Processing
+
+* Augmentation사용 여부는 큰 차이가 없었음.
+
+#### 5.2.3 Model Structure
+
+
+
+
 
 
