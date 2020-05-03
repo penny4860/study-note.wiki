@@ -33,7 +33,6 @@
     * additional sampling은 (26) 논문의 내용을 확인해 보자.
 
 
-
 # 2. 내용
 
 ## 1. Intro
@@ -347,4 +346,13 @@
     * negative sampling 공식 : ```supp_i**alpha```
     * ```alpha == 0``` : uniform sampling
     * ```alpha == 1``` : popularity sampling
+
+#### 4.4.2 Mini-batch Creation
+
+* Session-Parallel mini-batch
+	* <img src="https://www.researchgate.net/profile/Alexandros_Karatzoglou/publication/284579100/figure/fig2/AS:614315157631010@1523475555939/Session-parallel-mini-batch-creation.png" width=500 />	
+* 변형
+	1) item boosting
+	2) user-parallel mini-batch
+
 
