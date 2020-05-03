@@ -9,6 +9,7 @@
 
 * [문서정리](https://github.com/penny4860/study-note/wiki/%EB%AC%B8%EC%84%9C%EC%A0%95%EB%A6%AC)
 * 논문리뷰
+    * [Deep Learning for Sequential Recommendation](https://github.com/penny4860/study-note/wiki/Deep-Learning-for-Sequential-Recommendation)
     * [Bert4Rec](https://github.com/penny4860/study-note/wiki/Bert4Rec)
     * [Contextual Self-Attention Network for User Sequential Recommendation](https://github.com/penny4860/study-note/wiki/CSAN:-Contextual-Self-Attention-Network-for-User-Sequential-Recommendation)
     * [Context-aware Sequential Recommendation](https://github.com/penny4860/study-note/wiki/Context-aware-Sequential-Recommendation)
