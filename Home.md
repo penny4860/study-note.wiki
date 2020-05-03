@@ -7,6 +7,13 @@
 
 # 목차
 
+```
+# 1. 정리
+## 요약
+## 질문
+# 2. 내용
+```
+
 * 논문리뷰
     * [Bert4Rec](https://github.com/penny4860/study-note/wiki/Bert4Rec)
     * [Contextual Self-Attention Network for User Sequential Recommendation](https://github.com/penny4860/study-note/wiki/CSAN:-Contextual-Self-Attention-Network-for-User-Sequential-Recommendation)
