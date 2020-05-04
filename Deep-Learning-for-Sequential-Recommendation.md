@@ -418,7 +418,44 @@
 
 * Augmentation사용 여부는 큰 차이가 없었음.
 
+
 #### 5.2.3 Model Structure
+
+* Attention mechanism을 추가하는 것
+	* 좋아졌음
+* Combining with conventional method effects (KNN과 결합하는 것)
+	* 좋아졌음
+* User representation을 추가하는 것
+	* 논문에서의 실험결과는 안좋아졌음.
+	* 데이터셋의 문제일 수도 있음
+
+#### 5.2.4 Model Training
+
+* sampling method.
+* negative sample size
+	* Fig. 15.
+	* negative sample이 클수록 성능이 좋아짐.
+		* 32이후로는 경사가 완만하게 좋아짐
+	* Training time과 trade-off 관계에 있으므로 적절한 size를 선택하자.
+* loss function
+	* BPR-max, Top1-max, cross-entropy > BPR, Top1
+		* cross-entropy도 나쁘지 않았음.
+	* dataset에 따라 조금씩 다르게 나왔음.
+
+#### 5.2.5 Concluding Remarks
+
+* 논문에서의 제안
+	1) try all possible side information (이미지, 텍스트까지 포함)
+	2) behavior type과 target behavior의 관계를 고려할 것.
+		* 목적이 구매행동이라면 클릭행동은 노이즈가 될 수도 있음.
+	3) 학습과정에서
+		* data argumentation을 사용할것.
+			* 실험결과는 미미했음...
+		* loss 함수는 ```TOP1-max, BPR-max, crossentropy```
+		* negative sample size는 클수록 좋지만 학습시간과의 밸런스를 맞춰야함.
+	4) attention과 user representation을 붙여볼 것.
+
+
 
 
 
