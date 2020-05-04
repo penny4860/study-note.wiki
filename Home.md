@@ -54,6 +54,7 @@
     * [Frontend](https://github.com/penny4860/study-note/wiki/Frontend)
     * [HTML5](https://github.com/penny4860/study-note/wiki/HTML5-%ED%83%9C%EA%B7%B8)
     * [Pycharm](https://github.com/penny4860/study-note/wiki/Pycharm-%EB%8B%A8%EC%B6%95%ED%82%A4)
+    * [맥북](https://github.com/penny4860/study-note/wiki/macbook)
     * [Rest API](https://github.com/penny4860/study-note/wiki/Rest-API)
     * [visual studio code](https://github.com/penny4860/study-note/wiki/visual-studio-code)
     * [추천알고리즘 평가지표](https://github.com/penny4860/study-note/wiki/%EC%B6%94%EC%B2%9C%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-%ED%8F%89%EA%B0%80%EC%A7%80%ED%91%9C)
