@@ -2,38 +2,34 @@
 
 # 1. 정리
 
+## 요약
+
+### Sequential Recommendation 알고리즘의 분류
+
+<img src="https://github.com/penny4860/study-note/blob/master/images/seq-reco/category.png" width=500>
+
+1) Experience Based
+2) Transaction Based
+	* 1가지 행동(클릭)만 존재
+	* GRU4Rec / Bert4Rec / NextItNet(CNN기반)
+3) Interaction Based
+	* 다른 행동이 존재 : click / buy가 구분된다.
+
+### Influential Factors		
+
+<img src="https://github.com/penny4860/study-note/blob/master/images/seq-reco/Influential%20factors%20of%20DL-based%20models.png" width=700>
+
+
+<img src="https://github.com/penny4860/study-note/blob/master/images/seq-reco/The%20influential%20factors%20on%20DL-based%20sequential%20recommender%20systems.png" width=700>
+
 ## 질문
 
-* behavior object(item)의 다른 정보(image, text description)를 포함하는 방식을 조사해보자. : ```2.1```
-* Next item recommendation with self-attention. (2018) 논문리뷰 : ```2.3.2```
-* multi-behavior방식은 왜 (transaction-based방식처럼) user preference를 고려하지 않지? : ```3.1, 3.2```
-* GRU4Rec ```3.2.1.1```
-    * input 구조
-        * sequence의 모든 입력 item을 각각 임베딩해서 weighted average 해서 1개 vector를 입력하는 건가?
-        * item 각각을 임베딩해서 1개씩 순서대로 rnn에 입력하는 건가
-    * (그림8) 에서 embedding layer의 출력이 각 단계의 GRU에 연결되어있는건 어떤 의미지?
-    * 학습 방식
-        * session-parallel mini-batch 방식으로 batch를 구성할때 padding을 넣어서 길이를 맞추는 건가?
-        * popularity-based negative sampling 이 어떤건지 모르겠음..
-        * GRU4Rec의 학습 방법과 개선 버전의 논문을 리뷰하자.
-    * p-rnn 에서 item의 text/image 정보를 어떻게 추가했을까? (28번 논문)
-* ARNN (71)
-    * rnn기반 model에 user context 정보를 추가하는 방식을 확인
-* (37) : session을 target / supporting sequence로 분할해서 어떻게 쓰는 걸까? ```3.3.1. Rnn-based models```
-* (9) : 추천의 다양성을 추구한 논문 리뷰
+* negative sampling 이란
+	* 학습과정에서 positive/negative pair가 필요할때 negative sample을 정하는 방식을 negative sampling 이라고 함.
+* popularity based sampling
+	* popular한 item(같은 batch의 item)중에서 interaction이 없는 item을 negative sample로 정하는 방법
 * attention은 seq2seq구조인데 이걸 어떻게 쓴 걸까?
-* 테이블 1에 나온 논문들 리뷰하자.
-* ```Table 2. The influential factors on DL-based sequential recommender systems.``` 에 있는 논문들 리뷰
-* (56) : user의 behavior sequence를 입력으로 user representation을 어떻게 학습했는지 리뷰
-* negative sampling 관련
-    * popularity based sampling
-        * popular 한 item에 대해서 interaction 이 없으면 negative sample 이라고 했다.
-        * negative sample을 학습과정에서 어떻게 쓰겠다는 건지 모르겠음.
-    * uniform sampling을 negative sample을 사용하지 않는건가?
-    * additional sampling은 (26) 논문의 내용을 확인해 보자.
-* 평가 metric
-    * recall / MRR / map / ndcg 에 대해서 정리해보자.
-
+	* Bert구조처럼 encoder 부분을 떼어서 transformer layer를 기반으로 사용
 
 # 2. 내용
 
@@ -454,6 +450,31 @@
 		* loss 함수는 ```TOP1-max, BPR-max, crossentropy```
 		* negative sample size는 클수록 좋지만 학습시간과의 밸런스를 맞춰야함.
 	4) attention과 user representation을 붙여볼 것.
+
+## 6. Future Directions and Conclusions
+
+### 6.1 Future Directions
+
+* Open Issue
+	* Objective and comprehensive evaluations across different models
+		* 모델 구조에 대한 종합적인 비교가 필요함.
+	* More designs on embedding methods
+		* 임베딩 방식에 대한 연구가 필요함.
+			* (43 논문) : dependencies relationships among items and their attributes. 
+	* Advanced sampling strategies.
+		* Sequential Reco. 분야에서의 sampling 방식은 NLP에서의 sampling 보다 간단함.
+	* Better modeling user long-term preference
+	* Personalized recommendation based on polymorphic behavior trajectory
+	* Learning behavior sequences in real time. 
+	* Sequential recommendation for specific domains
+
+### 6.2 Conclusion
+
+* Sequential Reco. 알고리즘을 3가지 타입으로 분류
+* Influential Factor에 대해 정리하고 실험결과를 report
+
+
+
 
 
 
