@@ -1,5 +1,9 @@
 # 질문
 
+* 마법의 연금 굴리기
+    * 금 etf가 달러에대한 헤지 기능이 얼마나 있는지 분석해보자. 
+    * 현금성자산(1년단기채권)이 주식/채권에 대한 헤지 기능이 얼마나 있는지 분석해보자.
+    * 미국주식에 환헤지/헤지가아닌 경우의 수익률 비교  
 * Deep Learning Based Sequential Reco.
 	* uniform sampling을 negative sample을 random으로 정하는 건가?
 	* additional sampling은 (26) 논문의 내용을 확인해 보자.
@@ -25,6 +29,8 @@
 # 목차
 
 * [문서정리](https://github.com/penny4860/study-note/wiki/%EB%AC%B8%EC%84%9C%EC%A0%95%EB%A6%AC)
+* 금융
+    * [마연금](https://github.com/penny4860/study-note/wiki/%EB%A7%88%EB%B2%95%EC%9D%98-%EC%97%B0%EA%B8%88-%EA%B5%B4%EB%A6%AC%EA%B8%B0)
 * 논문리뷰
     * [Deep Learning for Sequential Recommendation](https://github.com/penny4860/study-note/wiki/Deep-Learning-for-Sequential-Recommendation)
     * [Bert4Rec](https://github.com/penny4860/study-note/wiki/Bert4Rec)
