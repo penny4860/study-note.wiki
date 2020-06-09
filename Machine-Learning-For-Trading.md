@@ -6,7 +6,7 @@
 * 데이터 파일 : https://finance.yahoo.com
 * 데이터 분석 예제 : [finance.py](https://github.com/penny4860/study-note/tree/master/sample-code/finance.py)
 * Rolling Mean
-    * <img src="https://github.com/penny4860/study-note/tree/master/images/finance/rolling_mean.png">
+    * <img src="https://github.com/penny4860/study-note/blob/master/images/finance/rolling_mean.png">
     * [rolling_mean.py](https://github.com/penny4860/study-note/tree/master/sample-code/rolling_mean.py)
 * Correlation 구하는 방법 : [corr.py](https://github.com/penny4860/study-note/tree/master/sample-code/corr.py)
     1) 자산별 csv파일 다운로드 : https://finance.yahoo.com
