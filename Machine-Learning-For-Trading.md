@@ -72,7 +72,36 @@
             * ```returns.corr(method="pearson")```
 
 
+## Lesson 1-7. Portpolio Statistics
 
+* Daily Portpolio value 계산
+    1) Input
+        * start_val
+        * start_date
+        * end_date
+        * symbols
+        * allocs ```=[0.4, 0.4, 0.1, 0.1]```
+    2) Flow 
+        1) prices(자산별 historical df) 를 정규화한다.
+            * ```normed = prices / prices[0]```
+        2) 분배비율을 곱한다. 
+            * ```alloced = normed * allocs```
+        3) 초기자산을 곱한다.
+            * ```pos_vals = alloced * start_val```
+        4) Portpolio value 계산
+            * ```port_val = pos_vals.sum(axis=1)```
+* Porpolio Statitics
+    * Daily Returns
+    * Cum. Returns : ```(port_val[-1] / port_val[0]) - 1.0```
+    * avg. daily returns : ```daily_returns.mean()``` 
+    * std. daily returns
+    * sharp ratio : ```K * daily_returns.mean()/daily_returns.std() ```
+        * K : ```sqrt(number of samples per year)```
+            * 1일마다 sampling : sqrt(252)
+            * 1주마다 sampling : sqrt(52)
+            * 1달마다 sampling : sqrt(12)
+        * sampling 주기를 짧게 하면 표준편차가 높아져서 SR값이 작아진다. 이것을 K값으로 보정
+    
 
 
 
