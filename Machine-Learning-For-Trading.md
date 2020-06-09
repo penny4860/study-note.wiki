@@ -5,7 +5,10 @@
 
 * 데이터 파일 : https://finance.yahoo.com
 * 데이터 분석 예제 : [finance.py](https://github.com/penny4860/study-note/tree/master/sample-code/finance.py)
-* Correlation 구하는 방법
+* Rolling Mean
+    * <img src="https://github.com/penny4860/study-note/tree/master/images/finance/rolling_mean.png">
+    * [rolling_mean.py](https://github.com/penny4860/study-note/tree/master/sample-code/rolling_mean.py)
+* Correlation 구하는 방법 : [corr.py](https://github.com/penny4860/study-note/tree/master/sample-code/corr.py)
     1) 자산별 csv파일 다운로드 : https://finance.yahoo.com
     2) 특정기간 동안 df로 읽어오기
     3) daily return 계산
