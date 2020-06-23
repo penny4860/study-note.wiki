@@ -32,6 +32,7 @@
 * 금융
     * [마연금](https://github.com/penny4860/study-note/wiki/%EB%A7%88%EB%B2%95%EC%9D%98-%EC%97%B0%EA%B8%88-%EA%B5%B4%EB%A6%AC%EA%B8%B0)
     * [연금저축 포폴](https://github.com/penny4860/study-note/wiki/%EC%97%B0%EA%B8%88%EC%A0%80%EC%B6%95-%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4)
+    * [4계정 포트폴리오](https://github.com/penny4860/study-note/wiki/4%EA%B3%84%EC%A0%88-%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4)
 * 논문리뷰
     * [Deep Learning for Sequential Recommendation](https://github.com/penny4860/study-note/wiki/Deep-Learning-for-Sequential-Recommendation)
     * [Bert4Rec](https://github.com/penny4860/study-note/wiki/Bert4Rec)
