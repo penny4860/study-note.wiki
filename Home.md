@@ -63,6 +63,8 @@
     * [Tensorflow Serving](https://github.com/penny4860/study-note/wiki/Tensorflow-serving)
     * [Tensorflow Serving Deploy](https://github.com/penny4860/study-note/wiki/Tensorflow-Serving-Deploy-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4)
     * [Tensorflow JS 개발환경](https://github.com/penny4860/study-note/wiki/Tensorflow-JS-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD)
+* 추천
+    * [Recommendation Systems with TensorFlow on GCP](https://github.com/penny4860/study-note/wiki/Recommendation-Systems-with-TensorFlow-on-GCP)
 * 장고
     * [rest api 구현과정](https://github.com/penny4860/study-note/wiki/%5B%EC%9E%A5%EA%B3%A0%5D-rest-api-%EC%95%B1%EA%B0%9C%EB%B0%9C%EC%88%9C%EC%84%9C)
     * [장고 구현 과정](https://github.com/penny4860/study-note/wiki/%5B%EC%9E%A5%EA%B3%A0%5D-%EC%9E%A5%EA%B3%A0-%EA%B5%AC%ED%98%84-%EA%B3%BC%EC%A0%95)
