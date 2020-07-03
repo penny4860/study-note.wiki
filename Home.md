@@ -1,9 +1,8 @@
 # 질문
 
-* 마법의 연금 굴리기
-    * 금 etf가 달러에대한 헤지 기능이 얼마나 있는지 분석해보자. 
-    * 현금성자산(1년단기채권)이 주식/채권에 대한 헤지 기능이 얼마나 있는지 분석해보자.
-    * 미국주식에 환헤지/헤지가아닌 경우의 수익률 비교  
+* 추천
+    * CF / CB를 결합하는 방식 조사.
+    * 각각의 장단점 정리
 * Deep Learning Based Sequential Reco.
 	* uniform sampling을 negative sample을 random으로 정하는 건가?
 	* additional sampling은 (26) 논문의 내용을 확인해 보자.
