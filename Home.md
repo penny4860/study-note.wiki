@@ -50,6 +50,7 @@
 * 딥러닝
     * [Multi-Head-Attention](https://github.com/penny4860/study-note/wiki/Multi-Head-Attention)
     * [Scaled-Dot-Product-Attention](https://github.com/penny4860/study-note/wiki/%ED%95%9C%EA%B5%AD%EC%96%B4-%EC%9E%84%EB%B2%A0%EB%94%A9-:-5.5.1-Scaled-Dot-Product-Attention)
+    * [Attention : seq2seq](https://github.com/penny4860/study-note/wiki/Attention-:-seq2seq)
     * [Batch Norm](https://github.com/penny4860/study-note/wiki/%5B%EB%94%A5%EB%9F%AC%EB%8B%9D%5D-BatchNorm)
     * [Hyper parameter setting](https://github.com/penny4860/study-note/wiki/%5B%EB%94%A5%EB%9F%AC%EB%8B%9D%5D-Hyper-parameter-setting-:-mNasnet,-Efficientnet)
     * [Optimization 방법 정리](https://github.com/penny4860/study-note/wiki/%5B%EB%94%A5%EB%9F%AC%EB%8B%9D%5D-Optimization-%EB%B0%A9%EB%B2%95-%EC%A0%95%EB%A6%AC)
