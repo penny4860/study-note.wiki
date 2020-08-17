@@ -34,11 +34,6 @@
     * [포폴](https://github.com/penny4860/study-note/wiki/%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4)
     * [4계절 포트폴리오](https://github.com/penny4860/study-note/wiki/4%EA%B3%84%EC%A0%88-%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4)
 * 논문리뷰
-    * [Deep Learning for Sequential Recommendation](https://github.com/penny4860/study-note/wiki/Deep-Learning-for-Sequential-Recommendation)
-    * [Bert4Rec](https://github.com/penny4860/study-note/wiki/Bert4Rec)
-    * [Contextual Self-Attention Network for User Sequential Recommendation](https://github.com/penny4860/study-note/wiki/CSAN:-Contextual-Self-Attention-Network-for-User-Sequential-Recommendation)
-    * [Context-aware Sequential Recommendation](https://github.com/penny4860/study-note/wiki/Context-aware-Sequential-Recommendation)
-    * [GRU4Rec](https://github.com/penny4860/study-note/wiki/GRU4Rec-:-Session-based-Recommendations-with-Recurrent-Neural-Networks)
     * [MobileNetV2](https://github.com/penny4860/study-note/wiki/%5B%EB%85%BC%EB%AC%B8%EB%A6%AC%EB%B7%B0%5D-MobilenetV2:-Inverted-Residuals-and-Linear-Bottlenecks)
     * [mNasNet](https://github.com/penny4860/study-note/wiki/%5B%EB%85%BC%EB%AC%B8%EB%A6%AC%EB%B7%B0%5D-:-MnasNet-%EA%B5%AC%EC%A1%B0)
     * [Yolo-v3](https://github.com/penny4860/study-note/wiki/%5B%EB%85%BC%EB%AC%B8%EB%A6%AC%EB%B7%B0%5D-YOLOv3-:-An-Incremental-Improvement)
@@ -64,6 +59,12 @@
     * [Tensorflow Serving Deploy](https://github.com/penny4860/study-note/wiki/Tensorflow-Serving-Deploy-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4)
     * [Tensorflow JS 개발환경](https://github.com/penny4860/study-note/wiki/Tensorflow-JS-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD)
 * 추천
+    * [Deep Learning for Sequential Recommendation](https://github.com/penny4860/study-note/wiki/Deep-Learning-for-Sequential-Recommendation)
+    * [Bert4Rec](https://github.com/penny4860/study-note/wiki/Bert4Rec)
+    * [Contextual Self-Attention Network for User Sequential Recommendation](https://github.com/penny4860/study-note/wiki/CSAN:-Contextual-Self-Attention-Network-for-User-Sequential-Recommendation)
+    * [Context-aware Sequential Recommendation](https://github.com/penny4860/study-note/wiki/Context-aware-Sequential-Recommendation)
+    * [GRU4Rec](https://github.com/penny4860/study-note/wiki/GRU4Rec-:-Session-based-Recommendations-with-Recurrent-Neural-Networks)
+    * [DeepFM](https://github.com/penny4860/study-note/wiki/DeepFM:-A-Factorization-Machine-based-Neural-Network-for-CTR-Prediction)
     * [Recommendation Systems with TensorFlow on GCP](https://github.com/penny4860/study-note/wiki/Recommendation-Systems-with-TensorFlow-on-GCP)
 * 장고
     * [rest api 구현과정](https://github.com/penny4860/study-note/wiki/%5B%EC%9E%A5%EA%B3%A0%5D-rest-api-%EC%95%B1%EA%B0%9C%EB%B0%9C%EC%88%9C%EC%84%9C)
