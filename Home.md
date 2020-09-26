@@ -58,6 +58,7 @@
     * [Tensorflow Serving](https://github.com/penny4860/study-note/wiki/Tensorflow-serving)
     * [Tensorflow Serving Deploy](https://github.com/penny4860/study-note/wiki/Tensorflow-Serving-Deploy-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4)
     * [Tensorflow JS 개발환경](https://github.com/penny4860/study-note/wiki/Tensorflow-JS-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD)
+    * [1d-cnn-multi-layer 구조](https://github.com/penny4860/study-note/wiki/1d-cnn-multi-layer-%EA%B5%AC%EC%A1%B0)
 * 추천
     * Cold Start 문제
         * [collaborative-filtering-and-deep-learning-based-recommendation-system-for-cold-start-items](https://github.com/penny4860/study-note/wiki/collaborative-filtering-and-deep-learning-based-recommendation-system-for-cold-start-items)
