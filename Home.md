@@ -1,5 +1,7 @@
 # 질문
 
+* Binary Cross Entropy Loss
+    * ```BCEWithLogitsLoss``` 를 사용하는 방법과 ```loss = -torch.mean(torch.sum(F.log_softmax(logits, 1) * labels, -1))```의 차이? 
 * 추천
     * CF / CB를 결합하는 방식 조사.
     * 각각의 장단점 정리
