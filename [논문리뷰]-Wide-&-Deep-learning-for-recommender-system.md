@@ -4,7 +4,7 @@
 
 ### 1) Wide & Deep 모델 : pointwise ranking 모델
 
-<img src="https://tensorflowkorea.files.wordpress.com/2016/06/image04.png" alt="focal loss" width="500"/> 
+<img src="https://tensorflowkorea.files.wordpress.com/2016/06/image04.png" alt="focal loss" width="800"/> 
 
 
 * ```P(Y=1 | x) = sigmoid(W_wide(.) + W_deep(.) + b) ```
@@ -24,7 +24,7 @@
 
 ### 2) 구글 앱스토어에 적용 : 
 
-<img src="https://edarchimbaud.github.io/img/2016-11-22-wide-and-deep-learning-for-recommender-systems/Screenshot%20from%202016-11-22%2021-07-22.png" alt="focal loss" width="500"/> 
+<img src="https://edarchimbaud.github.io/img/2016-11-22-wide-and-deep-learning-for-recommender-systems/Screenshot%20from%202016-11-22%2021-07-22.png" alt="focal loss" width="800"/> 
 
 1) Wide component
 	* Sparse Input Feature끼리의 interaction 정보를 직접 입력
