@@ -78,6 +78,7 @@
     * [Tensorflow JS 개발환경](https://github.com/penny4860/study-note/wiki/Tensorflow-JS-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD)
     * [1d-cnn-multi-layer 구조](https://github.com/penny4860/study-note/wiki/1d-cnn-multi-layer-%EA%B5%AC%EC%A1%B0)
 * 추천
+    * [Wide & Deep](https://github.com/penny4860/study-note/wiki/%5B%EB%85%BC%EB%AC%B8%EB%A6%AC%EB%B7%B0%5D-Wide-&-Deep-learning-for-recommender-system)
     * [CF](https://github.com/penny4860/study-note/wiki/Collaborative-Filtering)
     * [AE CF 에서 side information을 결합하는 방법](https://github.com/penny4860/study-note/wiki/AE-CF-%EC%97%90%EC%84%9C-side-information%EC%9D%84-%EA%B2%B0%ED%95%A9%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)
     * Cold Start 문제
