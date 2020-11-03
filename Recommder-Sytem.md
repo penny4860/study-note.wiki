@@ -2,9 +2,6 @@
 
 ## Wide & Deep learning
 
-* contextual information의 의미?
-* user feature, contextual feature, impression feature의 정확한 의미
-	* Youtube 논문에서의 서술을 참조해보자.
 * memorization / generalization의 장, 단점을 정리해보자.
 	* over generalization이면 뭐가 문제일까..
 * cross product transformation 수식
