@@ -53,7 +53,7 @@
 * 추천
     * [Neural Collaborative Autoencoder](https://github.com/penny4860/study-note/wiki/Neural-Collaborative-Autoencoder)
     * [Wide & Deep](https://github.com/penny4860/study-note/wiki/%5B%EB%85%BC%EB%AC%B8%EB%A6%AC%EB%B7%B0%5D-Wide-&-Deep-learning-for-recommender-system)
-    * [CF](https://github.com/penny4860/study-note/wiki/Collaborative-Filtering)
+    * [CF](https://github.com/penny4860/study-note/wiki/%5B%EC%B6%94%EC%B2%9C%5D-Collaborative-Filtering)
     * [AE CF 에서 side information을 결합하는 방법](https://github.com/penny4860/study-note/wiki/AE-CF-%EC%97%90%EC%84%9C-side-information%EC%9D%84-%EA%B2%B0%ED%95%A9%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)
     * Cold Start 문제
         * [collaborative-filtering-and-deep-learning-based-recommendation-system-for-cold-start-items](https://github.com/penny4860/study-note/wiki/collaborative-filtering-and-deep-learning-based-recommendation-system-for-cold-start-items)
