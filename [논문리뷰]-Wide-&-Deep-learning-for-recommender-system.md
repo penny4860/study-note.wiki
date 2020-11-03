@@ -43,15 +43,17 @@
 
 ## 질문
 
-* contextual information의 의미?
-* user feature, contextual feature, impression feature의 정확한 의미
-	* Youtube 논문에서의 서술을 참조해보자.
-* memorization / generalization의 장, 단점을 정리해보자.
-	* over generalization이면 뭐가 문제일까..
-* cross product transformation 수식
-* pointwise ranking 모델인데 negative sample은 안쓰는 건가?
-	* 아니면 positive sample 1개이고 나머지는 모두 negative로?
-* Factorization Machine은 뭘까?
+### user feature, contextual feature, impression feature의 의미
+
+* user feature
+	* user의 feature : age, 성별, 국가
+* contextual feature
+	* local time of day, day of week, device등
+* impression feature
+	* (평가대상이되는) item의 feature
+	* item age, item popularity 등
+	* Youtube 추천 시스템은 impression feature를 이용하기위해 2단계로 분류
+	* pointwise learning-to-rank 방식에서 사용할 수 있다.
 
 # 2. 내용
 
