@@ -12,6 +12,16 @@
 	* 아니면 positive sample 1개이고 나머지는 모두 negative로?
 * Factorization Machine은 뭘까?
 
+## Neural Collaborative Autoencoder
+
+* user profile을 CF에 어떻게 결합하는지 알아보자 (20)
+* item description 정보를 CF에 어떻게 결합하는지 알아보자 (37, 38)
+	* side information 을 결합하는 방식
+* low-rank representation 에서 rank의 의미
+* sparse한 user에게만 DA를 하는 이유?
+* DA과정에서 dropout한 item도 원래의 score를 맞추도록 학습하는 건가?
+
+
 ## AE기반 CF
 
 * ```BCEWithLogitsLoss``` 를 사용하는 방법과 ```loss = -torch.mean(torch.sum(F.log_softmax(logits, 1) * labels, -1))```의 차이? 
