@@ -14,10 +14,6 @@
 
 ## Neural Collaborative Autoencoder
 
-* user profile을 CF에 어떻게 결합하는지 알아보자 (20)
-* item description 정보를 CF에 어떻게 결합하는지 알아보자 (37, 38)
-	* side information 을 결합하는 방식
-* low-rank representation 에서 rank의 의미
 * sparse한 user에게만 DA를 하는 이유?
 * DA과정에서 dropout한 item도 원래의 score를 맞추도록 학습하는 건가?
 
