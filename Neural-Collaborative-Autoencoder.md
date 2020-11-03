@@ -28,6 +28,12 @@
 
 ## 질문
 
+* low-rank representation 에서 rank의 의미
+	* 행렬의 rank
+		* column vector로 생성될 수 있는 vector space의 dimension
+	* Matrix Factorization으로 rating matix를 low-rank matrix로 분해한다.
+
+
 # 2. 내용
 
 ## 1. Intro
