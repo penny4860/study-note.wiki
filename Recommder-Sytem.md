@@ -68,7 +68,7 @@
 * [Recommendation Systems with TensorFlow on GCP](https://github.com/penny4860/study-note/wiki/Recommendation-Systems-with-TensorFlow-on-GCP)
 * [continuous feature value를 normalize 하는 방법](https://github.com/penny4860/study-note/wiki/%5B%EC%B6%94%EC%B2%9C%5D-Continuous-Feature-Value%EB%A5%BC-normalize-%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)
 * [추천알고리즘 평가지표](https://github.com/penny4860/study-note/wiki/%EC%B6%94%EC%B2%9C%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-%ED%8F%89%EA%B0%80%EC%A7%80%ED%91%9C)
-
+* [쿠팡 추천시스템](https://github.com/penny4860/study-note/wiki/%EC%BF%A0%ED%8C%A1%EC%B6%94%EC%B2%9C%EC%8B%9C%EC%8A%A4%ED%85%9C-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C-(Deview-2019))
 
 
 
