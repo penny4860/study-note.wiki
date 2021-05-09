@@ -48,7 +48,6 @@
     * [Index page 구현](https://github.com/penny4860/study-note/wiki/%5B%EC%9E%A5%EA%B3%A0%5D-index-page-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
 * 기타
     * [Frontend](https://github.com/penny4860/study-note/wiki/Frontend)
-    * [HTML5](https://github.com/penny4860/study-note/wiki/HTML5-%ED%83%9C%EA%B7%B8)
     * [맥북](https://github.com/penny4860/study-note/wiki/macbook)
     * [Rest API](https://github.com/penny4860/study-note/wiki/Rest-API)
     * [visual studio code](https://github.com/penny4860/study-note/wiki/visual-studio-code)
