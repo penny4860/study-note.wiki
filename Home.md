@@ -52,8 +52,6 @@
     * [맥북](https://github.com/penny4860/study-note/wiki/macbook)
     * [Rest API](https://github.com/penny4860/study-note/wiki/Rest-API)
     * [visual studio code](https://github.com/penny4860/study-note/wiki/visual-studio-code)
-    * [칼만필터 : single mode](https://github.com/penny4860/study-note/wiki/%EC%B9%BC%EB%A7%8C%ED%95%84%ED%84%B0-:-single-mode)
-    * [칼만필터 : multiple mode](https://github.com/penny4860/study-note/wiki/%EC%B9%BC%EB%A7%8C%ED%95%84%ED%84%B0-:-multiple-mode)
 
 
 
