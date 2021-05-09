@@ -49,7 +49,6 @@
 * 기타
     * [Frontend](https://github.com/penny4860/study-note/wiki/Frontend)
     * [HTML5](https://github.com/penny4860/study-note/wiki/HTML5-%ED%83%9C%EA%B7%B8)
-    * [Pycharm](https://github.com/penny4860/study-note/wiki/Pycharm-%EB%8B%A8%EC%B6%95%ED%82%A4)
     * [맥북](https://github.com/penny4860/study-note/wiki/macbook)
     * [Rest API](https://github.com/penny4860/study-note/wiki/Rest-API)
     * [visual studio code](https://github.com/penny4860/study-note/wiki/visual-studio-code)
